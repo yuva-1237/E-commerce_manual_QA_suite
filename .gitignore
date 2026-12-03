@@ -1,0 +1,19 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Logs & Temporary Files
+*.log
+debug.log
+~$*.xlsx
+*.tmp
+
+# Node / Build caches (if optional tooling used)
+node_modules/
+dist/
+
+# Sensitive / Local Env
+.env
+.env.local
